@@ -162,7 +162,7 @@ document.addEventListener('DOMContentLoaded', function() {
     
     document.addEventListener('keydown', function(event) {
         if (event.code === 'Space') {
-            event.preventDefault(); // 防止页面滚动
+            event.preventDefault(); 
             if (isRunning) {
                 stopTimer();
             } else {
